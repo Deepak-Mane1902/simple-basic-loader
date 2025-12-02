@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <style>
+          *{
+               margin: 0;
+               padding: 0;
+               box-sizing: border-box;
+          }
+          body, html {
+               height: 100%;
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               background-color: rgb(26, 24, 24);
+          }
+          span {
+               display: inline-block;
+               width: 10px;
+               height: 10px;
+               margin: 2px;
+               
+               background-color: rgb(245, 128, 128);
+               animation: move 1s infinite alternate;
+               border-radius: 50%;
+               transition: all 0.5s ease;
+          }
+
+          span:nth-child(1) {
+               animation-delay: 0.2s;
+          }
+          span:nth-child(2) {
+               animation-delay: 0.4s;
+          }
+          span:nth-child(3) {
+               animation-delay: 0.6s;
+          }
+          @keyframes move {
+               0% {
+                    /* transform: translateX(0); */
+                    background-color: rgb(82, 106, 236);
+                    opacity: 0;
+               }
+               100% {
+                    opacity: 1;
+                    /* transform: translateX(-50px); */
+                    background-color: rgb(201, 74, 233);
+               }}
+               h1 {
+                    position: absolute;
+                    color: white;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 50px;
+                    top: 30%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+               }
+               .anime{
+                    display: flex;
+                    gap: 1%;
+               }
+     </style>
+</head>
+<body>
+     <div class="anime">
+          <h1>loading please wait <span></span>
+          <span></span>
+          <span></span>
+          </h1>
+
+     </div>
+</body>
+</html>
